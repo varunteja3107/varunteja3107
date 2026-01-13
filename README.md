@@ -1,16 +1,51 @@
-## Hi there 👋
+# 👋 Hi, I'm Varun Teja
 
-<!--
-**varunteja3107/varunteja3107** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Student  
+🤖 AI & Python Enthusiast  
+🏢 Intern @ IBM | CodSoft | Future Interns  
+📍 Bengaluru, India  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+I am a Computer Science student with a strong interest in Artificial Intelligence,
+Python programming, and problem-solving. I enjoy building AI-driven projects,
+participating in hackathons, and continuously upgrading my technical skills.
+
+---
+
+## 🧠 Skills
+- Python
+- Artificial Intelligence & Machine Learning
+- Large Language Models (LLMs)
+- RAG-based Systems
+- Agentic AI
+- Web Development (Wix)
+- Problem Solving
+
+---
+
+## 📂 Featured Projects
+
+### ♟️ Tic-Tac-Toe AI
+🔗 https://github.com/varunteja3107/tic-tac-toe-ai  
+- AI-based Tic-Tac-Toe game using Python
+- Intelligent decision-making and game logic
+
+### 🌐 AI-Powered Website
+🔗 https://github.com/varunteja3107/ai-powered-website-wix  
+- AI-integrated website built using Wix
+- Dynamic user interaction with intelligent features
+
+---
+
+## 📜 Certifications
+- Oracle Cloud Infrastructure 2025 – AI Foundations Associate
+- Forge Certified – JP Morgan FCS
+- HP & Google Certifications
+
+---
+
+## 🤝 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/varunteja3107
+- Email: varunteja3107@gmail.com
